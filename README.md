@@ -159,6 +159,4 @@ secrets.h
 - API keys stay in a separate secrets file.
 - Typing a valid command must work without Wi-Fi or the AI.
 
-## License
 
-Add the license of your choice (for example MIT) as a `LICENSE` file and name it here.
